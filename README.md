@@ -1,2 +1,1 @@
-# CS2308-MAD-LAB
-Mobile Application Development
+# FSD_Assignment
